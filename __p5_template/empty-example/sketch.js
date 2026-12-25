@@ -1,6 +1,6 @@
 function setup() {
   // put setup code here
-  si
+
   background(0)
 }
 
